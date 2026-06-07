@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+openai
+openai-agents
+python-dotenv
+tavily-python
+resend
+beautifulsoup4
+certifi
